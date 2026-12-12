@@ -1,0 +1,121 @@
+.hero {
+   clip-path: polygon(0% 0%, 100% 0%, 100% 90%, 0% 100%);
+}
+
+.month .input-group {
+    box-shadow: 0 0 10px 5px rgba(0,0,0,0.1);
+}
+
+
+
+.overlay {
+    content:"";
+    position: absolute;
+    background: url("/Moshify/images/popular.svg") no-repeat;
+    width: 60px;
+    height: 80px;
+    top: -5px;
+    right: 2px;
+}
+
+.pitch .icon-container {
+    background: var(--bs-primary);
+    opacity: 0.5;
+    width: 50px;
+    height: 50px;
+    padding: 10px;
+    border-radius: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    fill: var(--bs-danger);
+}
+.pitch .icon-1 {
+    width: 50px;
+    height: 50px;
+
+}
+
+
+
+.pitch .icon-link {
+    color: var(--bs-info);
+    font-weight: bold;
+    text-decoration: none;
+    transition: all 0.2s ease-in-out;
+}
+
+.pitch .icon-link::after {
+    content: "-->";
+    color: var(--bs-info);
+}
+
+.pitch .icon-link:hover::after {
+    margin-left: 2px;
+}
+
+.fade-left {
+    animation: fade 1s ease;
+}
+
+.panel {
+    clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 0% 90%);
+}
+
+.testimonial .testimonial-container {
+    background: #f4f4f4;
+}
+
+.testimonial .testimonial-name {
+    color: rebeccapurple;
+}
+
+.footer .footer-text{
+    flex: 2 !important;
+}
+
+.footer .footer-btn {
+    flex: 1 !important;
+}
+
+.footer-flex a {
+    color: #f4f4f4;
+    text-decoration: none;
+}
+
+.footer-flex p {
+    color: #f4f4f4;
+}
+
+
+@keyframes fade {
+    0% {
+        transform: translateX(100%);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}
+
+
+
+@media screen and (max-width: 992px) {
+    .hero .text-container {
+        padding: 70px 0;
+    }
+
+    .month .input-group {
+        width: 100% !important;
+    }
+
+    .footer .text-container {
+        flex-direction: column !important;
+        align-items: center !important;
+    }
+
+    .footer .footer-btn button {
+        padding: 0.5rem 2.5rem !important;
+    }
+
+}
